@@ -1,0 +1,5 @@
+plant_id,vehicle_type_id,loading_time_min,unloading_time_min,max_vehicles,max_stops,stop_radius_km,fixed_cost
+P001,VT1,30,20,3,3,15,80
+P001,VT2,45,30,4,4,20,120
+P001,VT3,60,45,3,5,30,160
+P001,VT4,90,60,2,6,40,220

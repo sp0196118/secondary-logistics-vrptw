@@ -1,0 +1,6 @@
+material_id,material_name,gross_weight_mt,gross_volume_m3,plant_id,ndp_per_mt
+M001,SKU-Beverage-500ml,0.0005,0.0006,P001,5000
+M002,SKU-Snack-200g,0.0002,0.0003,P001,2000
+M003,SKU-Dairy-1L,0.001,0.001,P001,4000
+M004,SKU-Homecare-2kg,0.002,0.0025,P001,3000
+M005,SKU-Confect-100g,0.0001,0.0002,P001,2500

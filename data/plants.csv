@@ -1,0 +1,2 @@
+plant_id,plant_name,latitude,longitude,opening_time_min,closing_time_min,queue_time_min,num_bays
+P001,Central Depot Mumbai,19.076,72.8777,360,1320,20,4

@@ -1,0 +1,16 @@
+customer_id,customer_name,latitude,longitude,zone,opening_time_min,closing_time_min,queue_time_min
+C001,Andheri Distributor,19.1136,72.8697,Z1,480,900,15
+C002,Borivali Retailer,19.2307,72.8567,Z1,540,960,15
+C003,Dadar Whole-seller,19.0178,72.8478,Z2,420,840,20
+C004,Thane Super-store,19.2183,72.9781,Z2,480,900,20
+C005,Navi Mumbai Hub,19.033,73.0297,Z3,540,1020,15
+C006,Panvel Depot,18.9894,73.1175,Z3,600,1080,25
+C007,Vashi Trade Centre,19.0759,73.0074,Z3,480,960,15
+C008,Kalyan Branch,19.2403,73.1305,Z4,540,1020,20
+C009,Dombivli Agent,19.2183,73.0878,Z4,480,900,15
+C010,Ulhasnagar Store,19.2167,73.15,Z4,420,840,20
+C011,Vasai Distributor,19.3641,72.8395,Z1,600,1080,15
+C012,Virar Outlet,19.4647,72.8114,Z1,540,1020,15
+C013,Bhiwandi Warehouse,19.2967,73.0631,Z4,480,960,30
+C014,Airoli Supermart,19.1536,72.9988,Z3,540,960,15
+C015,Kurla Hub,19.0726,72.8792,Z2,420,900,15

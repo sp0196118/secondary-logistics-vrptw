@@ -1,0 +1,4 @@
+parameter,value,description
+current_time_min,420,Current planning start (07:00)
+planning_time_min,60,Time for indent + vehicle reporting
+planning_date,20250115,Today's date (integer)
